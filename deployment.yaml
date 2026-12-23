@@ -14,6 +14,6 @@ spec:
     spec:
       containers:
         - name: web-app
-          image: tamil546/devops-web-app:b63a8bcf6c3ac64d4cdebf772573c973d8dfc035
+          image: tamil546/devops-web-app:0235f550df5b41aad10a322d30132c617f2ab34c
           ports:
             - containerPort: 80
