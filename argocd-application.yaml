@@ -12,7 +12,7 @@ spec:
   source:
     repoURL: https://github.com/tamizha12/devops-web-deployment.git
     targetRevision: main
-    path: .
+    path: helm/devops-web-app
 
   destination:
     server: https://kubernetes.default.svc
@@ -20,5 +20,5 @@ spec:
 
   syncPolicy:
     automated:
-      prune: true
+      prune: false
       selfHeal: true
